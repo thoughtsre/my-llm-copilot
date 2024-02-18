@@ -12,7 +12,7 @@ qengine = QueryEngine()
 
 def chat(message, history):
     
-    return qengine.query(message)
+    return qengine.query(message).response
 
 
 if __name__ == "__main__":
@@ -27,4 +27,4 @@ if __name__ == "__main__":
     
     print(conf.__dict__)
     
-    gr.ChatInterface(chat, title=conf.name).launch()
+    gr.ChatInterface(chat, title=conf.name).launch(inbrowser=True)

@@ -1,6 +1,9 @@
 gradio
 transformers
+llama-index
 llama-index-core 
 llama-index-readers-file 
-llama-index-llms-ollama 
+llama-index-llms-huggingface
 llama-index-embeddings-huggingface
+accelerate 
+bitsandbytes>0.37.0
